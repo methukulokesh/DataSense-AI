@@ -567,4 +567,35 @@ if uploaded_file is not None:
 
 
         st.sidebar.markdown("---")
-        st.sidebar.success("🚀 Developed by Lokesh")
+    st.sidebar.markdown("---")
+
+    st.sidebar.success("👨‍💻 Developer Profile")
+
+    st.sidebar.markdown("""
+    **Lokesh**
+
+    🎓 B.Tech Computer Science & Engineering (Data Science)
+
+    🚀 AI • Data Analytics • Machine Learning
+
+    📧 **methukulokeshsai253@gmail.com**
+
+    🐙 **github.com/methukulokesh**
+
+    ---
+
+    **Core Technologies**
+
+    • Python  
+    • SQL  
+    • Pandas  
+    • NumPy  
+    • Scikit-learn  
+    • Streamlit  
+    • Plotly  
+    • Power BI
+
+    ---
+
+    ⭐ **DataSense AI v1.0**
+    """)
